@@ -1,0 +1,28 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.3
+pydantic==2.10.4
+pydantic-settings==2.7.0
+email-validator==2.2.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+# passlib 1.7.4's bcrypt backend self-test breaks on bcrypt>=4.1 (bcrypt
+# dropped the `__about__` attribute passlib probes for, and got stricter
+# about >72-byte inputs during that same self-test). Pinned to the last
+# version confirmed compatible with passlib until passlib cuts a new
+# release.
+bcrypt==4.0.1
+python-multipart==0.0.20
+fpdf2==2.8.2
+
+# --- Dev / tooling ---
+ruff==0.8.4
+black==24.10.0
+mypy==1.14.0
+pytest==8.3.4
+pytest-cov==6.0.0
+httpx==0.28.1
+types-passlib==1.7.7.20260211
+types-python-jose==3.5.0.20260408
